@@ -1,0 +1,10 @@
+body { color: #142340; background: #f2f5fa; }
+main.container { max-width: 1080px; }
+h1 { font-weight: 750; letter-spacing: -.04em; }
+.metric, .panel { background: white; border: 1px solid #dce3ee; border-radius: 1rem; padding: 1.25rem; }
+.metric h2 { font-size: .9rem; color: #465773; }
+.metric strong { font-size: 2rem; }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 1rem 0; }
+.filters > div { flex: 1 1 16rem; max-width: 28rem; }
+.filters .form-check { margin-bottom: .45rem; }
+td:last-child { white-space: nowrap; }
